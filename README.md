@@ -181,9 +181,11 @@ Star the repo if you find it useful!
 
 
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Developer-Platform-APIS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Developer-Platform-APIS&type=date&legend=top-left)
+
 ---
-
-
 
 **Made for platform engineers, API architects, full-stack developers, and open-source builders.**  
 
