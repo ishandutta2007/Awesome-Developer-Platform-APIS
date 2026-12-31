@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Developer Platform](https://elastic.co)**  
-
-  Unified search, observability, and vector database APIs, client SDKs, and developer tooling for building real-time search and AI-powered applications.
-
-
-
-- **[Stripe](https://stripe.com)**  
-
-  Industry-standard financial infrastructure and payments API platform renowned for its developer experience, versioned REST APIs, webhooks, and client SDKs.
-
-
-
-- **[Twilio](https://twilio.com)**  
-
-  Cloud communications platform offering programmable APIs for SMS, voice, video, email (SendGrid), and customer engagement workflows.
-
-
-
-- **[Postman](https://postman.com)**  
-
-  Collaborative API lifecycle platform for designing, mocking, testing, documenting, and monitoring REST, GraphQL, gRPC, and WebSocket APIs.
-
-
-
-- **[Auth0 (Okta)](https://auth0.com)**  
-
-  Drop-in authentication and authorization API platform providing OAuth 2.0, OIDC, SSO, MFA, and customizable login flows for web and mobile apps.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Managed open-source Firebase alternative offering instant REST and GraphQL APIs over PostgreSQL, authentication, edge functions, and realtime subscriptions.
-
-
-
-- **[Vercel](https://vercel.com)**  
-
-  Frontend cloud and developer experience platform providing Git-integrated deployments, edge middleware, serverless functions, and preview environments.
-
-
-
-- **[Cloudflare Workers](https://cloudflare.com)**  
-
-  Global serverless edge compute platform allowing developers to deploy low-latency JavaScript, TypeScript, Rust, and Python APIs across hundreds of cities.
-
-
-
-- **[Kong Konnect](https://konghq.com)**  
-
-  Cloud-native API lifecycle management platform providing unified API gateways, service catalog discovery, developer portals, and traffic governance.
-
-
-
-- **[RapidAPI](https://rapidapi.com)**  
-
-  Enterprise API hub and marketplace enabling developers to discover, test, connect, and monetize thousands of public and internal microservices APIs.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elastic Developer Platform](https://elastic.co)** | Unified search, observability, and vector database APIs, client SDKs, and developer tooling for building real-time search and AI-powered applications. | Starts at $95/mo (Elastic Cloud Standard) | 14-day free trial on Elastic Cloud; self-hosted Basic tier free forever |
+| **[Stripe](https://stripe.com)** | Industry-standard financial infrastructure and payments API platform renowned for its developer experience, versioned REST APIs, webhooks, and client SDKs. | 2.9% + $0.30 per successful card charge | Free sandbox/test mode forever; $0/mo base fee |
+| **[Twilio](https://twilio.com)** | Cloud communications platform offering programmable APIs for SMS, voice, video, email (SendGrid), and customer engagement workflows. | Starts at $0.0079/SMS or $0.0085/min voice | Free trial with ~$15.50 credit and 1 trial phone number |
+| **[Postman](https://postman.com)** | Collaborative API lifecycle platform for designing, mocking, testing, documenting, and monitoring REST, GraphQL, gRPC, and WebSocket APIs. | Starts at $14/user/mo (Basic, billed annually) | Up to 3 collaborators, 25 collection runs/mo, 1,000 API calls/mo |
+| **[Auth0 (Okta)](https://auth0.com)** | Drop-in authentication and authorization API platform providing OAuth 2.0, OIDC, SSO, MFA, and customizable login flows for web and mobile apps. | Starts at $35/mo (B2C Essentials, 500 MAUs) | Up to 25,000 MAUs, unlimited logins, 2 social connections |
+| **[Supabase](https://supabase.com)** | Managed open-source Firebase alternative offering instant REST and GraphQL APIs over PostgreSQL, authentication, edge functions, and realtime subscriptions. | Starts at $25/mo (Pro plan) | 2 active projects, 500 MB database, 50,000 MAUs, 5 GB egress |
+| **[Vercel](https://vercel.com)** | Frontend cloud and developer experience platform providing Git-integrated deployments, edge middleware, serverless functions, and preview environments. | Starts at $20/user/mo (Pro plan) | Hobby plan free forever (100 GB bandwidth, 100k edge requests/mo, non-commercial) |
+| **[Cloudflare Workers](https://cloudflare.com)** | Global serverless edge compute platform allowing developers to deploy low-latency JavaScript, TypeScript, Rust, and Python APIs across hundreds of cities. | Starts at $5/mo (Workers Paid, 10M requests) | 100,000 requests/day, 10 ms CPU time per invocation |
+| **[Kong Konnect](https://konghq.com)** | Cloud-native API lifecycle management platform providing unified API gateways, service catalog discovery, developer portals, and traffic governance. | Starts at $100/mo (Plus plan, 1M API requests) | 1 control plane, up to 1M API requests/mo |
+| **[RapidAPI](https://rapidapi.com)** | Enterprise API hub and marketplace enabling developers to discover, test, connect, and monetize thousands of public and internal microservices APIs. | Starts at $0/mo + provider-set API tiers | Free developer account; public APIs include 500–1,000 free requests/mo |
 
 
 
