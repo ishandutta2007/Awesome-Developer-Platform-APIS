@@ -190,3 +190,9 @@ Star the repo if you find it useful!
 **Made for platform engineers, API architects, full-stack developers, and open-source builders.**  
 
 Let's make developer platforms and APIs more open, composable, and productive.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Developer Platform & APIs**! If you found this curated list helpful, please consider **starring, forking, and sharing** the repository with your team and community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates.
