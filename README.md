@@ -1,18 +1,12 @@
-# Awesome-Developer-Platform-APIS
+# Awesome Developer Platform & APIs
 
-## Top Developer Platform & APIs Ecosystem
+## Top Internal Developer Portals (IDP), API Gateways, BaaS & Edge Runtime APIs Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Internal Developer Portals (IDP), API Gateways, SDKs, Authentication, BaaS & Edge Runtime Platforms*  
-
+**Curated List of SaaS Developer Platforms & Open-Source GitHub Projects**  
+*Focused on Internal Developer Portals (IDP), API Gateways, SDKs, Authentication & IAM, Backend-as-a-Service (BaaS), and Edge Compute Runtimes*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Developer Platforms & APIs**. These tools provide self-service developer portals, API gateways, authentication/authorization engines, backend-as-a-service (BaaS) APIs, edge compute runtimes, and API design/testing suites to accelerate software delivery and standardize developer experience (DevEx).
+This repository is a comprehensive, community-curated directory of **SaaS developer platforms** and **open-source API infrastructure projects**. Whether you are evaluating enterprise API management, self-hosted Internal Developer Portals (IDPs), OAuth 2.0/OIDC authentication engines, Postgres-backed BaaS stacks, or low-latency edge runtimes, this guide compares pricing, free-tier limits, company scale, and GitHub adoption to help platform engineers and API architects build composable, vendor-neutral developer ecosystems.
 
 
 
