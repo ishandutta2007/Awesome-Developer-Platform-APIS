@@ -1,3 +1,5 @@
+![Awesome Developer Platform & APIs Banner](assets/banner.svg)
+
 # Awesome Developer Platform & APIs
 
 ## Top Internal Developer Portals (IDP), API Gateways, BaaS & Edge Runtime APIs Ecosystem
