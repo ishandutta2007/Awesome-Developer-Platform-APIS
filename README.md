@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global developer platform and API management market is estimated at **$15B–$25B+ annually** (spanning API gateways, internal developer portals, BaaS, and developer-first infrastructure APIs) and continues to grow rapidly with cloud-native and AI-driven architectures. The sector is **moderately fragmented**, with dominant category leaders in specialized verticals (such as Stripe in payments, Cloudflare in edge compute, and Postman in API testing) alongside a vibrant ecosystem of composable open-source alternatives.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global developer platform and API management market is estimated at **$15B�
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Supabase (Self-Hosted)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source backend platform combining PostgreSQL, PostgREST, GoTrue auth, Realtime, and Storage into a unified developer API stack.
@@ -137,7 +137,7 @@ The global developer platform and API management market is estimated at **$15B�
 - **[GetPort Ocean](https://github.com/port-labs/ocean)** [![GitHub stars](https://img.shields.io/github/stars/port-labs/ocean?style=social&color=white)](https://github.com/port-labs/ocean/stargazers)  
   Open-source developer portal integrations for syncing cloud infrastructure, CI/CD pipelines, and API specs into a single catalog.
 
-### Additional Strong Open-Source Options
+### ✨ Additional Strong Open-Source Options
 
 - Many community **OpenAPI specification linters ([Spectral](https://github.com/stoplightio/spectral))** [![GitHub stars](https://img.shields.io/github/stars/stoplightio/spectral?style=social&color=white)](https://github.com/stoplightio/spectral/stargazers) and **Backstage software templates** for golden-path developer onboarding.
 
@@ -145,7 +145,7 @@ The global developer platform and API management market is estimated at **$15B�
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -163,7 +163,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
